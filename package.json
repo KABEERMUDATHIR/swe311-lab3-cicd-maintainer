@@ -1,0 +1,24 @@
+{
+  "name": "swe311-lab3-cicd-maintainer",
+  "version": "1.0.0",
+  "description": "SWE311 Lab 3 - Open-Source Development Process and CI/CD Workflows",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test",
+    "lint": "eslint ."
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yusufakubt252320-lgtm/swe311-lab3-cicd-maintainer.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/yusufakubt252320-lgtm/swe311-lab3-cicd-maintainer/issues"
+  },
+  "homepage": "https://github.com/yusufakubt252320-lgtm/swe311-lab3-cicd-maintainer#readme",
+  "devDependencies": {
+    "eslint": "^10.17.0"
+  }
+}
